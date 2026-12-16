@@ -20,11 +20,16 @@ Angular · TypeScript · Gemini & Google AI Studio · Firebase · Socket.IO / We
 
 Fun, open experiments with Angular, Gemini and Firebase. New ones land here as I build them. Pinned repos below are the best place to start.
 
+Most of my day-to-day code lives in private repos for work, my studio and my classes, so the open source here is the part I can share. 🔒
+
 ## 🌱 What I'm up to
 
 - Sharing open, reusable patterns for real-time AI apps in Angular
 - Planning a student-focused AI meetup in Salt Lake City to help the next generation of engineers get started
 
+
 ## 📫 Find me
 
-[LinkedIn](https://www.linkedin.com/in/john-christiansen-81455555/) · [GDE profile](https://developers.google.com/profile/u/jrchristiansen)
+🌐 [johnchristiansen.com](https://johnchristiansen.com) · [LinkedIn](https://www.linkedin.com/in/john-christiansen-81455555/) · [GDE profile](https://developers.google.com/profile/u/jrchristiansen)
+
+🚀 I also build products at [Sukuino Studios](https://www.sukuino.com)
