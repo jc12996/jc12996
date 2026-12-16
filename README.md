@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm John Christiansen 👋
 
-<!--
-**jc12996/jc12996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Google Developer Expert in Angular** · Software Engineer at Limble · Adjunct Professor of Computer Science (BYU & SNHU) · Spanish Fork, Utah
 
-Here are some ideas to get you started:
+I build real-time, AI-powered web apps with **Angular**, and I love helping other developers, especially students, do the same.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎤 Talks & workshops
+
+- **Exploring the Architecture of Our AI Solar System**: DevFest SLC 2026 keynote (GDG Salt Lake City, Sep 2026)
+  How to build a live AI app in Angular with webhooks, WebSockets and Gemini, with no polling.
+  [Slides on LinkedIn](https://www.linkedin.com/posts/john-christiansen-81455555_exploring-the-architecture-of-our-ai-solar-ugcPost-7539107515339354112-qU_M/) · [PDF](https://drive.google.com/file/d/1Ap4XOWDerE77bW2jEtYX55MPshhU2F1y/view)
+- **Exploring AI: The Future of Coding**: GDE mentor, GDG Salt Lake City (Dec 2026)
+  Helping developers new to AI get started, with a focus on Firebase and AI security.
+
+## 🛠️ What I work with
+
+Angular · TypeScript · Gemini & Google AI Studio · Firebase · Socket.IO / WebSockets · Node.js / Express · Flutter
+
+## 🧪 Open source pet projects
+
+Fun, open experiments with Angular, Gemini and Firebase. New ones land here as I build them. Pinned repos below are the best place to start.
+
+## 🌱 What I'm up to
+
+- Sharing open, reusable patterns for real-time AI apps in Angular
+- Planning a student-focused AI meetup in Salt Lake City to help the next generation of engineers get started
+
+## 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/john-christiansen-81455555/) · [GDE profile](https://developers.google.com/profile/u/jrchristiansen)
